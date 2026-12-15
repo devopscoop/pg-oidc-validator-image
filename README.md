@@ -39,7 +39,8 @@ spec:
 
 ## Tags
 
-Every build pushes two tags:
+Every build pushes two tags, each a multi-arch image for `linux/amd64` and
+`linux/arm64`:
 
 - `<pg_major>-<distro>` (e.g. `18-trixie`) — moving, always the latest build.
 - `<pg_major>-<distro>-<yyyymmdd>` — immutable. **Pin this one in gitops**:
